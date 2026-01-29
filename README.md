@@ -2,18 +2,18 @@
 
 A simple RESTful API built with Go, PostgreSQL, and standard libraries. This project implements a layered architecture (Controller/Handler, Service, Repository, Model) for managing Categories and Products.
 
-## 🚀 Live Demo
+## Live Demo
 
 [Coming Soon](https://example.com)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Language**: Go (Golang)
 - **Database**: PostgreSQL
 - **Configuration**: Viper
 - **Driver**: lib/pq
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 .
@@ -27,7 +27,7 @@ A simple RESTful API built with Go, PostgreSQL, and standard libraries. This pro
 └── main.go             # Application entry point & Routing
 ```
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Categories
 
@@ -49,7 +49,7 @@ A simple RESTful API built with Go, PostgreSQL, and standard libraries. This pro
 | `PUT`    | `/api/product/{id}` | Update existing product                    |
 | `DELETE` | `/api/product/{id}` | Delete product                             |
 
-## 📝 API Request Examples
+## API Request Examples
 
 ### 1. Create Category
 
@@ -91,7 +91,7 @@ A simple RESTful API built with Go, PostgreSQL, and standard libraries. This pro
 }
 ```
 
-## ⚙️ Run Locally
+## Run Locally
 
 ### 1. Prerequisites
 
@@ -119,7 +119,7 @@ go mod tidy
 go run main.go
 ```
 
-## 📌 Database Schema
+## Database Schema
 
 The project uses a simple relational schema:
 
