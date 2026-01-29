@@ -10,7 +10,6 @@ import (
 	"simple-crud-2/handlers"
 	"simple-crud-2/repositories"
 	"simple-crud-2/services"
-	"strings"
 
 	"github.com/spf13/viper"
 )
@@ -22,7 +21,6 @@ type Config struct {
 
 func main() {
 	viper.AutomaticEnv()
-	viper.SetEnvKeyReplacer(strings.NewReplacer("_", ""))
 
 	if _, err := os.Stat(".env"); err == nil {
 		viper.SetConfigFile(".env")

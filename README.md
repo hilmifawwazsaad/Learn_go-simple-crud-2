@@ -1,10 +1,10 @@
-# Go Simple CRUD API
+# Go Simple CRUD API 2
 
 A simple RESTful API built with Go, PostgreSQL, and standard libraries. This project implements a layered architecture (Controller/Handler, Service, Repository, Model) for managing Categories and Products.
 
 ## Live Demo
 
-[Coming Soon](https://example.com)
+[https://go-simple-crud-2-production.up.railway.app/](https://go-simple-crud-2-production.up.railway.app/)
 
 ## Tech Stack
 
